@@ -1,0 +1,6 @@
+[project]
+name = "degututor"
+version = "0.1.0"
+description = "中小企業診断士 第1次試験の学習を支援するチューター"
+requires-python = ">=3.13"
+dependencies = []
