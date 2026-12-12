@@ -6,13 +6,13 @@
 
 前提: [mise](https://mise.jdx.dev/) が入っていること。
 
-```
+```sh
 mise trust
 mise install
-uv sync --locked
+mise exec -- uv sync --locked
 ```
 
 - `mise trust` / `mise install`: mise.toml の Python と uv を入れる。
-- `uv sync --locked`: uv.lock どおりに .venv を作る。
+- `mise exec -- uv sync --locked`: mise の入れた uv で、uv.lock どおりに .venv を作る。シェルで mise を有効にしていれば（`mise activate`）、`uv sync --locked` だけでもよい。
 
 リポジトリへの変更はすべてチケット（dg）を通して行う。詳しくは CLAUDE.md を参照。
