@@ -1,0 +1,18 @@
+ticket: t3
+rounds:
+  - at: 2026-12-12T18:05:06Z
+    findings:
+      - severity: light
+        category: documents
+        cause: plan
+        file: mise.toml
+        line: 1
+        reason: The development environment setup steps (mise install, then uv sync) are not written anywhere in the repository. The repository has no README, so this is a gap that already existed, not something this change made stale.
+        fix: Add a short setup section (mise install; uv sync --locked) to a README or CLAUDE.md in a follow-up ticket.
+      - severity: light
+        category: wording
+        cause: implementation
+        file: pyproject.toml
+        line: 4
+        reason: description is an empty string (left from the uv init template).
+        fix: Write a one-line description of the project, or remove the key.
